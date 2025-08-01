@@ -1,0 +1,98 @@
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Slider container */
+.slider-container {
+  width: 320px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+/* Slide wrapper */
+.slider {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Each slide */
+.slide {
+  min-width: 100%;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Milkshake image */
+.slide img {
+  width: 180px;
+  height: auto;
+  background: transparent;
+}
+
+/* Title / Flavor name */
+.slide h2 {
+  font-size: 1.5em;
+  color: #333;
+  margin: 10px 0;
+}
+
+/* Detail text like weight and description */
+.details {
+  font-size: 0.9em;
+  color: #555;
+  margin: 5px 0;
+}
+
+/* Status tag (e.g. "Best Seller") */
+.tag {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 10px;
+  background: #ffda77;
+  color: #333;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 0.8em;
+}
+
+/* Navigation buttons */
+.buttons {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  padding: 0 15px;
+}
+
+/* Individual buttons */
+.buttons button {
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 50%;
+  font-size: 1.2em;
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+/* Hover effect for buttons */
+.buttons button:hover {
+  background: #fff;
+}
